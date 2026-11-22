@@ -1,0 +1,77 @@
+{
+  "fields": [
+    "id",
+    "origin",
+    "target",
+    "since",
+    "until",
+    "certainty"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "X1",
+      "origin": "A1",
+      "target": "R1",
+      "since": "2026-01-01",
+      "until": "",
+      "certainty": "yes"
+    },
+    {
+      "id": "X2",
+      "origin": "A2",
+      "target": "R1",
+      "since": "2026-01-01",
+      "until": "2026-06-20",
+      "certainty": "yes"
+    },
+    {
+      "id": "X3",
+      "origin": "A2",
+      "target": "R2",
+      "since": "2026-06-20",
+      "until": "",
+      "certainty": "yes"
+    },
+    {
+      "id": "X4",
+      "origin": "A3",
+      "target": "R2",
+      "since": "2026-01-01",
+      "until": "",
+      "certainty": "yes"
+    },
+    {
+      "id": "X5",
+      "origin": "A4",
+      "target": "R2",
+      "since": "2026-01-01",
+      "until": "",
+      "certainty": "yes"
+    },
+    {
+      "id": "X6",
+      "origin": "R1",
+      "target": "G1",
+      "since": "2026-01-01",
+      "until": "",
+      "certainty": "yes"
+    },
+    {
+      "id": "X7",
+      "origin": "R2",
+      "target": "G1",
+      "since": "2026-01-01",
+      "until": "",
+      "certainty": "yes"
+    },
+    {
+      "id": "X8",
+      "origin": "R2",
+      "target": "G2",
+      "since": "2026-06-20",
+      "until": "",
+      "certainty": "?"
+    }
+  ]
+}

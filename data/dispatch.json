@@ -1,0 +1,45 @@
+{
+  "fields": [
+    "id",
+    "battery",
+    "nodes",
+    "state",
+    "starts",
+    "ends"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "DP1",
+      "battery": "U1",
+      "nodes": "A1,R1",
+      "state": "accepted",
+      "starts": "2026-07-30T08:00:00",
+      "ends": "2026-07-30T14:00:00"
+    },
+    {
+      "id": "DP2",
+      "battery": "U3",
+      "nodes": "G1",
+      "state": "accepted",
+      "starts": "2026-07-30T08:00:00",
+      "ends": "2026-07-30T14:00:00"
+    },
+    {
+      "id": "DP3",
+      "battery": "U2",
+      "nodes": "R2,A4",
+      "state": "proposed",
+      "starts": "2026-07-30T08:30:00",
+      "ends": "2026-07-30T11:00:00"
+    },
+    {
+      "id": "DP4",
+      "battery": "U1",
+      "nodes": "R2",
+      "state": "proposed",
+      "starts": "2026-07-30T10:00:00",
+      "ends": "2026-07-30T12:00:00"
+    }
+  ]
+}

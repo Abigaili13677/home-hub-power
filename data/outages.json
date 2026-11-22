@@ -1,0 +1,338 @@
+{
+  "fields": [
+    "id",
+    "incident",
+    "feeder",
+    "start",
+    "end",
+    "cause",
+    "evidence"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "EV00-L1",
+      "incident": "INC00",
+      "feeder": "L1",
+      "start": "2026-04-01T09:00:00",
+      "end": "",
+      "cause": "maintenance",
+      "evidence": "partial"
+    },
+    {
+      "id": "EV00-L2",
+      "incident": "INC00",
+      "feeder": "L2",
+      "start": "2026-04-01T10:00:00",
+      "end": "",
+      "cause": "maintenance",
+      "evidence": "partial"
+    },
+    {
+      "id": "EV01-L1",
+      "incident": "INC01",
+      "feeder": "L1",
+      "start": "2026-04-07T09:00:00",
+      "end": "2026-04-07T09:45:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV01-L2",
+      "incident": "INC01",
+      "feeder": "L2",
+      "start": "2026-04-07T10:00:00",
+      "end": "2026-04-07T10:45:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV01-L3",
+      "incident": "INC01",
+      "feeder": "L3",
+      "start": "2026-04-07T11:00:00",
+      "end": "2026-04-07T11:45:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV02-L2",
+      "incident": "INC02",
+      "feeder": "L2",
+      "start": "2026-04-13T09:00:00",
+      "end": "2026-04-13T10:30:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV03-L1",
+      "incident": "INC03",
+      "feeder": "L1",
+      "start": "2026-04-19T09:00:00",
+      "end": "2026-04-19T12:00:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV03-L2",
+      "incident": "INC03",
+      "feeder": "L2",
+      "start": "2026-04-19T10:00:00",
+      "end": "2026-04-19T13:00:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV04-L2",
+      "incident": "INC04",
+      "feeder": "L2",
+      "start": "2026-04-25T09:00:00",
+      "end": "2026-04-25T10:15:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV05-L1",
+      "incident": "INC05",
+      "feeder": "L1",
+      "start": "2026-05-01T09:00:00",
+      "end": "2026-05-01T09:30:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV05-L2",
+      "incident": "INC05",
+      "feeder": "L2",
+      "start": "2026-05-01T10:00:00",
+      "end": "2026-05-01T10:30:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV05-L3",
+      "incident": "INC05",
+      "feeder": "L3",
+      "start": "2026-05-01T11:00:00",
+      "end": "2026-05-01T11:30:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV06-L1",
+      "incident": "INC06",
+      "feeder": "L1",
+      "start": "2026-05-07T09:00:00",
+      "end": "2026-05-07T09:45:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV06-L2",
+      "incident": "INC06",
+      "feeder": "L2",
+      "start": "2026-05-07T10:00:00",
+      "end": "2026-05-07T10:45:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV07-L3",
+      "incident": "INC07",
+      "feeder": "L3",
+      "start": "2026-05-13T09:00:00",
+      "end": "",
+      "cause": "maintenance",
+      "evidence": "partial"
+    },
+    {
+      "id": "EV08-L2",
+      "incident": "INC08",
+      "feeder": "L2",
+      "start": "2026-05-19T09:00:00",
+      "end": "2026-05-19T12:00:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV09-L1",
+      "incident": "INC09",
+      "feeder": "L1",
+      "start": "2026-05-25T09:00:00",
+      "end": "2026-05-25T10:15:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV09-L2",
+      "incident": "INC09",
+      "feeder": "L2",
+      "start": "2026-05-25T10:00:00",
+      "end": "2026-05-25T11:15:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV09-L3",
+      "incident": "INC09",
+      "feeder": "L3",
+      "start": "2026-05-25T11:00:00",
+      "end": "2026-05-25T12:15:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV10-L2",
+      "incident": "INC10",
+      "feeder": "L2",
+      "start": "2026-05-31T09:00:00",
+      "end": "2026-05-31T09:30:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV11-L3",
+      "incident": "INC11",
+      "feeder": "L3",
+      "start": "2026-06-06T09:00:00",
+      "end": "2026-06-06T09:45:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV12-L1",
+      "incident": "INC12",
+      "feeder": "L1",
+      "start": "2026-06-12T09:00:00",
+      "end": "2026-06-12T10:30:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV12-L2",
+      "incident": "INC12",
+      "feeder": "L2",
+      "start": "2026-06-12T10:00:00",
+      "end": "2026-06-12T11:30:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV13-L1",
+      "incident": "INC13",
+      "feeder": "L1",
+      "start": "2026-06-18T09:00:00",
+      "end": "2026-06-18T12:00:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV13-L2",
+      "incident": "INC13",
+      "feeder": "L2",
+      "start": "2026-06-18T10:00:00",
+      "end": "2026-06-18T13:00:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV13-L3",
+      "incident": "INC13",
+      "feeder": "L3",
+      "start": "2026-06-18T11:00:00",
+      "end": "2026-06-18T14:00:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV14-L2",
+      "incident": "INC14",
+      "feeder": "L2",
+      "start": "2026-06-24T09:00:00",
+      "end": "",
+      "cause": "maintenance",
+      "evidence": "partial"
+    },
+    {
+      "id": "EV15-L1",
+      "incident": "INC15",
+      "feeder": "L1",
+      "start": "2026-06-30T09:00:00",
+      "end": "2026-06-30T09:30:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV15-L2",
+      "incident": "INC15",
+      "feeder": "L2",
+      "start": "2026-06-30T10:00:00",
+      "end": "2026-06-30T10:30:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV16-L2",
+      "incident": "INC16",
+      "feeder": "L2",
+      "start": "2026-07-06T09:00:00",
+      "end": "2026-07-06T09:45:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV17-L1",
+      "incident": "INC17",
+      "feeder": "L1",
+      "start": "2026-07-12T09:00:00",
+      "end": "2026-07-12T10:30:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV17-L2",
+      "incident": "INC17",
+      "feeder": "L2",
+      "start": "2026-07-12T10:00:00",
+      "end": "2026-07-12T11:30:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV17-L3",
+      "incident": "INC17",
+      "feeder": "L3",
+      "start": "2026-07-12T11:00:00",
+      "end": "2026-07-12T12:30:00",
+      "cause": "weather",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV18-L1",
+      "incident": "INC18",
+      "feeder": "L1",
+      "start": "2026-07-18T09:00:00",
+      "end": "2026-07-18T12:00:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV18-L2",
+      "incident": "INC18",
+      "feeder": "L2",
+      "start": "2026-07-18T10:00:00",
+      "end": "2026-07-18T13:00:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    },
+    {
+      "id": "EV19-L3",
+      "incident": "INC19",
+      "feeder": "L3",
+      "start": "2026-07-24T09:00:00",
+      "end": "2026-07-24T10:15:00",
+      "cause": "maintenance",
+      "evidence": "verified"
+    }
+  ]
+}

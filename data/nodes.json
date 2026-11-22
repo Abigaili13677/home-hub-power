@@ -1,0 +1,77 @@
+{
+  "fields": [
+    "id",
+    "kind",
+    "feeder",
+    "watts",
+    "zone",
+    "priority"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "A1",
+      "kind": "terminal",
+      "feeder": "L1",
+      "watts": "24",
+      "zone": "north",
+      "priority": "1"
+    },
+    {
+      "id": "A2",
+      "kind": "terminal",
+      "feeder": "L2",
+      "watts": "28",
+      "zone": "north",
+      "priority": "1"
+    },
+    {
+      "id": "A3",
+      "kind": "terminal",
+      "feeder": "L3",
+      "watts": "30",
+      "zone": "west",
+      "priority": "0"
+    },
+    {
+      "id": "A4",
+      "kind": "terminal",
+      "feeder": "L3",
+      "watts": "26",
+      "zone": "west",
+      "priority": "1"
+    },
+    {
+      "id": "R1",
+      "kind": "relay",
+      "feeder": "L1",
+      "watts": "46",
+      "zone": "north",
+      "priority": "0"
+    },
+    {
+      "id": "R2",
+      "kind": "relay",
+      "feeder": "L2",
+      "watts": "35",
+      "zone": "west",
+      "priority": "0"
+    },
+    {
+      "id": "G1",
+      "kind": "gateway",
+      "feeder": "L3",
+      "watts": "20",
+      "zone": "central",
+      "priority": "0"
+    },
+    {
+      "id": "G2",
+      "kind": "gateway",
+      "feeder": "L2",
+      "watts": "18",
+      "zone": "east",
+      "priority": "0"
+    }
+  ]
+}

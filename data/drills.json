@@ -1,0 +1,45 @@
+{
+  "fields": [
+    "id",
+    "incident",
+    "scope",
+    "start",
+    "duration",
+    "min_guaranteed",
+    "actual",
+    "node"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "L01",
+      "incident": "LOCAL01",
+      "scope": "L1,L3",
+      "start": "2026-07-30T09:00:00",
+      "duration": "180",
+      "min_guaranteed": "90",
+      "actual": "76",
+      "node": "A1"
+    },
+    {
+      "id": "L02",
+      "incident": "LOCAL01",
+      "scope": "L1,L3",
+      "start": "2026-07-30T09:00:00",
+      "duration": "180",
+      "min_guaranteed": "90",
+      "actual": "0",
+      "node": "A4"
+    },
+    {
+      "id": "L03",
+      "incident": "LOCAL02",
+      "scope": "L2,L3",
+      "start": "2026-07-30T09:30:00",
+      "duration": "90",
+      "min_guaranteed": "45",
+      "actual": "",
+      "node": "A2"
+    }
+  ]
+}

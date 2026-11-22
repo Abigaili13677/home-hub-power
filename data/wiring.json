@@ -1,0 +1,82 @@
+{
+  "fields": [
+    "id",
+    "battery",
+    "node",
+    "max_watts",
+    "move_minutes"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "W1",
+      "battery": "U1",
+      "node": "A1",
+      "max_watts": "90",
+      "move_minutes": "0"
+    },
+    {
+      "id": "W2",
+      "battery": "U1",
+      "node": "R1",
+      "max_watts": "90",
+      "move_minutes": "0"
+    },
+    {
+      "id": "W3",
+      "battery": "U1",
+      "node": "R2",
+      "max_watts": "90",
+      "move_minutes": "45"
+    },
+    {
+      "id": "W4",
+      "battery": "U2",
+      "node": "A2",
+      "max_watts": "60",
+      "move_minutes": "15"
+    },
+    {
+      "id": "W5",
+      "battery": "U2",
+      "node": "R2",
+      "max_watts": "60",
+      "move_minutes": "0"
+    },
+    {
+      "id": "W6",
+      "battery": "U2",
+      "node": "A4",
+      "max_watts": "60",
+      "move_minutes": "0"
+    },
+    {
+      "id": "W7",
+      "battery": "U3",
+      "node": "G1",
+      "max_watts": "45",
+      "move_minutes": "0"
+    },
+    {
+      "id": "W8",
+      "battery": "U3",
+      "node": "G2",
+      "max_watts": "45",
+      "move_minutes": "20"
+    },
+    {
+      "id": "W9",
+      "battery": "U4",
+      "node": "G2",
+      "max_watts": "40",
+      "move_minutes": "0"
+    },
+    {
+      "id": "W10",
+      "battery": "U4",
+      "node": "A3",
+      "max_watts": "40",
+      "move_minutes": "45"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "fields": [
+    "id",
+    "battery",
+    "zone",
+    "wh",
+    "time",
+    "state"
+  ],
+  "key": "id",
+  "rows": [
+    {
+      "id": "M1",
+      "battery": "U1",
+      "zone": "north",
+      "wh": "150",
+      "time": "2026-07-20T11:00:00",
+      "state": "verified"
+    },
+    {
+      "id": "M2",
+      "battery": "U2",
+      "zone": "west",
+      "wh": "95",
+      "time": "2026-07-20T11:00:00",
+      "state": "verified"
+    },
+    {
+      "id": "M3",
+      "battery": "U3",
+      "zone": "central",
+      "wh": "80",
+      "time": "2026-07-20T12:00:00",
+      "state": "verified"
+    },
+    {
+      "id": "M4",
+      "battery": "U1",
+      "zone": "north",
+      "wh": "106",
+      "time": "2026-07-22T10:00:00",
+      "state": "verified"
+    },
+    {
+      "id": "M5",
+      "battery": "U2",
+      "zone": "west",
+      "wh": "61",
+      "time": "2026-07-22T10:00:00",
+      "state": "suspect"
+    },
+    {
+      "id": "M6",
+      "battery": "U4",
+      "zone": "east",
+      "wh": "72",
+      "time": "2026-07-22T10:00:00",
+      "state": "verified"
+    }
+  ]
+}
