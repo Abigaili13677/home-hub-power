@@ -10,3 +10,12 @@
 python3 inspect_records.py
 python3 -m unittest discover -s tests -v
 ```
+
+共因停电与备电投放分析在 `risk/`（仅标准库），按事件发生时刻的链路拓扑、三值可达（在线/可能/失联）、右删失事件和共享负载一次性耗电口径计算：
+
+```sh
+python3 -m risk.run_analysis          # 生成 docs/analysis_report.md
+python3 -I risk/run_analysis.py       # 隔离模式等价入口，不依赖当前目录
+```
+
+关键口径：关联故障只按同一 `incident` 与有证据的接线/通告认定；`end` 缺失或 `evidence=partial` 的事件按右删失单列；`certainty=?` 的链路只产生“可能可用”；同一电池的共享负载按总瓦数一次扣减，`move_minutes` 调拨途中两端均不可用；只有 `accepted` 安排与 `verified` 电量计入确定可守范围。
